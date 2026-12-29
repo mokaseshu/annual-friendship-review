@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Annual Friendship Review 2026</title>
+<meta name="description" content="Attendance is compulsory. Proxy is not allowed. Come and find out your official role in the friend group.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Annual Friendship Review 2026">
+<meta property="og:description" content="Attendance is compulsory. Proxy is not allowed.">
+<meta property="og:url" content="https://mokaseshu.github.io/annual-friendship-review/">
+<meta property="og:image" content="https://mokaseshu.github.io/annual-friendship-review/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c36b8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6 60 56H4Z' fill='%23e79a32' stroke='%2314123a' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='38' r='4'/%3E%3Ccircle cx='39' cy='38' r='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bowlby-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bowlby One";src:url(fonts/bowlby-one-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Comic Neue";src:url(fonts/comic-neue-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Comic Neue";src:url(fonts/comic-neue-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --blue:#1c36b8;--blue2:#2747d8;--yellow:#ffd21f;--red:#df2a1c;--pink:#ff78ae;--sea:#1fb6c6;--sand:#ffe2a0;
+  --gold:#e79a32;--green:#0f8f5c;--ink:#14123a;--white:#fff;
+  --dock:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--ink)}
+body{font-family:"Comic Neue","Comic Sans MS",cursive;font-weight:700;color:var(--ink);font-size:18px;line-height:1.4;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.s1 :focus-visible{outline-color:var(--yellow)}
+
+#deck{position:fixed;inset:0;overflow:hidden}
+.slide{position:absolute;inset:0;overflow:hidden auto;padding:28px 24px calc(var(--dock) + 36px);display:flex;backface-visibility:hidden}
+.wrap{position:relative;width:min(1060px,100%);margin:auto;z-index:1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;align-items:center}
+.two>.head{grid-column:1/-1}
+.lead{font-size:clamp(18px,1.9vw,22px);max-width:34em;margin-top:14px;text-wrap:balance}
+
+.btn{color:var(--ink);background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:12px 26px;font-size:20px;box-shadow:0 6px 0 var(--ink);transition:transform .1s,box-shadow .1s;white-space:nowrap}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 var(--ink)}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn.red{background:var(--red);color:var(--white)}
+.btn.white{background:var(--white)}
+.btn.green{background:var(--green);color:var(--white)}
+
+.wa{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.12;letter-spacing:.01em;font-size:clamp(42px,8.2vw,96px)}
+.wa .w{display:inline-block;white-space:nowrap;margin-right:.04em}
+.wa .w:last-child{margin-right:0}
+.wa .arc{display:inline-block}
+.wa .l{display:inline-block;position:relative}
+.wa .ext{position:absolute;inset:0;font-style:normal;color:var(--ex);-webkit-text-stroke:.07em var(--ex);text-shadow:.02em .02em 0 var(--ex),.04em .04em 0 var(--ex),.06em .06em 0 var(--ex),.08em .08em 0 var(--ex),.1em .1em 0 var(--ex),.12em .12em 0 var(--ex)}
+.wa .fr{position:relative;font-weight:400;background:linear-gradient(var(--g1) 22%,var(--g2) 78%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.live .wa .l{animation:var(--enter,drop) .75s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(var(--i)*45ms + .35s)}
+@keyframes drop{from{transform:translateY(-120vh) rotate(-200deg)}}
+@keyframes zoomspin{from{transform:scale(0) rotate(720deg)}}
+@keyframes slidein{from{transform:translateX(110vw) skewX(-40deg)}}
+@keyframes stretch{from{transform:scale(3,0)}}
+@keyframes flip{from{transform:perspective(400px) rotateY(270deg);opacity:0}}
+@keyframes rise{from{transform:translateY(100vh) rotate(90deg)}}
+
+.s1{background:var(--blue);color:var(--white);text-align:center}
+.rays{position:absolute;left:50%;top:44%;width:240vmax;height:240vmax;margin:-120vmax 0 0 -120vmax;background:repeating-conic-gradient(var(--blue2) 0 9deg,var(--blue) 9deg 18deg);animation:turn 90s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.s1 .wa{font-size:clamp(46px,min(11.4vw,17vh),148px);--enter:drop}
+.s1 .wa .w{display:block;margin:0}
+.s1 .lead{margin:clamp(22px,4vh,44px) auto 0}
+.register{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.register input{width:min(300px,100%);background:var(--white);color:var(--ink);border:3px solid var(--ink);border-radius:999px;padding:12px 24px;font-size:20px;text-align:center}
+.register input::placeholder{color:#5c5a80}
+.stamp{display:inline-block;margin-top:24px;border:6px solid var(--yellow);color:var(--yellow);border-radius:14px;padding:6px 26px;font-size:clamp(24px,3.6vw,38px);transform:rotate(-5deg);animation:stamp .45s cubic-bezier(.3,1.6,.5,1) both;overflow-wrap:anywhere}
+@keyframes stamp{from{transform:rotate(20deg) scale(5);opacity:0}}
+
+.s2{background:var(--yellow)}
+.s2 .wa{--g1:#ff7a59;--g2:#d3170b;--ex:#14123a;--enter:slidein}
+.pie{display:flex;align-items:center;gap:26px}
+.pie svg{width:min(44%,250px);flex:none;transform:rotate(-90deg);overflow:visible}
+.pie circle{fill:none;stroke-width:50;stroke-dasharray:0 314.16}
+.live .pie circle{animation:grow .9s ease-out forwards;animation-delay:var(--d)}
+@keyframes grow{to{stroke-dasharray:var(--len) 314.16}}
+.key{list-style:none;display:grid;gap:8px}
+.key li{display:grid;grid-template-columns:20px auto;gap:10px;align-items:start;line-height:1.25}
+.key i{width:20px;height:20px;border:3px solid var(--ink);border-radius:5px;margin-top:2px}
+.phone{background:var(--white);border:4px solid var(--ink);border-radius:30px;padding:24px;text-align:center;box-shadow:0 10px 0 var(--ink)}
+.phone.ring{animation:ring .5s linear 2}
+@keyframes ring{0%,100%{transform:none}15%{transform:rotate(-4deg) translateX(-5px)}35%{transform:rotate(4deg) translateX(5px)}55%{transform:rotate(-4deg) translateX(-5px)}75%{transform:rotate(4deg) translateX(5px)}}
+.phone dl{display:grid;gap:12px;margin-bottom:20px;min-height:148px;align-content:center}
+.phone dt{font-weight:400}
+.phone dd{font-size:clamp(20px,2.2vw,26px);line-height:1.2}
+.phone dd.pop{animation:pop .4s cubic-bezier(.3,1.7,.5,1) both}
+.truth{color:var(--red)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+
+.s3{background:var(--sea)}
+.s3::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:var(--sand);border-radius:50% 50% 0 0/36px 36px 0 0}
+.s3 .wrap{z-index:2;text-align:center}
+.s3 .wa{--g1:#fff8c9;--g2:#ffb400;--ex:#0b4a6b;--enter:rise}
+.s3 .lead{margin-inline:auto}
+.crowd{position:relative;display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:4px 10px;height:clamp(150px,27vh,210px);margin-top:16px}
+.mate{width:clamp(44px,5.6vw,64px);height:auto;overflow:visible;animation:bob .8s ease-in-out infinite alternate;animation-delay:calc(var(--n)*-130ms)}
+@keyframes bob{to{transform:translateY(-7px)}}
+.excuse{position:absolute;left:50%;top:0;background:var(--white);border:3px solid var(--ink);border-radius:22px;padding:8px 20px;font-size:clamp(20px,2.5vw,28px);line-height:1.2;translate:-50% 0;width:max-content;max-width:94%;animation:pop .35s cubic-bezier(.3,1.7,.5,1) both;z-index:3}
+.count{font-size:clamp(20px,2.4vw,26px);margin:16px 0}
+
+.s4{background-color:#fff;background-image:linear-gradient(90deg,rgba(223,42,28,.55) 50%,transparent 50%),linear-gradient(rgba(223,42,28,.55) 50%,transparent 50%);background-size:72px 72px}
+.s4 .wa{--g1:#ffe45c;--g2:#ff9d00;--ex:#14123a;--enter:stretch}
+.bill{background:var(--white);padding:22px 24px 30px;box-shadow:0 10px 26px rgba(20,18,58,.35);transform:rotate(-2deg);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),95% 100%,90% calc(100% - 12px),85% 100%,80% calc(100% - 12px),75% 100%,70% calc(100% - 12px),65% 100%,60% calc(100% - 12px),55% 100%,50% calc(100% - 12px),45% 100%,40% calc(100% - 12px),35% 100%,30% calc(100% - 12px),25% 100%,20% calc(100% - 12px),15% 100%,10% calc(100% - 12px),5% 100%,0 calc(100% - 12px))}
+.bill table{width:100%;border-collapse:collapse}
+.bill td{padding:6px 0;vertical-align:top;line-height:1.25}
+.bill td:last-child{text-align:right;padding-left:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bill tr:last-child td{border-top:3px solid var(--ink);padding-top:12px;font-size:26px}
+.arena{position:relative;height:270px;background:var(--white);border:4px solid var(--ink);border-radius:24px;overflow:hidden;touch-action:manipulation}
+.arena p{position:absolute;left:0;right:0;top:14px;text-align:center;padding:0 14px;pointer-events:none}
+.arena .run{position:absolute;left:50%;top:50%;translate:-50% -50%;transition:left .16s ease-out,top .16s ease-out}
+.arena .later{position:absolute;right:16px;bottom:18px;background:none;border:0;text-decoration:underline;text-underline-offset:4px;padding:8px}
+
+.s5{background:var(--pink)}
+.s5 .wa{--g1:#ffffff;--g2:#ffd21f;--ex:#7a0f5c;--enter:zoomspin}
+.wheelbox{position:relative;width:min(100%,430px,50vh);margin:auto}
+.wheel{display:block;width:100%;transform:rotate(0);border-radius:50%;overflow:visible}
+.wheel text{font-family:"Comic Neue",cursive;font-weight:700;font-size:15.5px;fill:var(--ink)}
+.pin{position:absolute;left:50%;top:-16px;width:44px;margin-left:-22px;z-index:2}
+.verdict{min-height:168px;display:flex;flex-direction:column;justify-content:center}
+.verdict h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:clamp(30px,4vw,50px);line-height:1.08}
+.verdict.pop{animation:pop .5s cubic-bezier(.3,1.7,.5,1) both}
+.verdict p{font-size:clamp(19px,2vw,24px);margin-top:10px;max-width:24em}
+
+.s6{background:var(--green);text-align:center}
+.s6 .wa{--g1:#ffe9f3;--g2:#ff5fa2;--ex:#5b0b2f;--enter:flip}
+.s6 .wa .l .fr,.s6 .wa .l .ext{display:inline-block}
+.cert{background:#fffdf2;border:4px solid var(--ink);outline:3px solid var(--gold);outline-offset:-16px;border-radius:8px;width:min(720px,100%);margin:20px auto 24px;padding:clamp(28px,4vw,40px) clamp(28px,5vw,56px);box-shadow:0 12px 0 rgba(20,18,58,.45)}
+.cert h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:clamp(28px,4.6vw,48px);line-height:1.1;margin:8px 0;overflow-wrap:anywhere}
+.cert .role{color:var(--red)}
+.cert small{display:block;font-size:16px;font-weight:400;margin-top:12px}
+.acts{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.petal{position:fixed;top:-40px;z-index:5;pointer-events:none;width:26px;height:26px}
+
+.dock{position:fixed;left:0;right:0;bottom:0;height:var(--dock);z-index:20;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:end;padding:0 max(18px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));pointer-events:none}
+.dock>*{pointer-events:auto}
+.sir{background:none;border:0;width:112px;height:118px;padding:0}
+.sir svg{width:100%;height:100%;overflow:visible}
+.sir:hover svg{animation:wiggle .5s}
+@keyframes wiggle{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+.sir .lids{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.sir .stick{transform-box:fill-box;transform-origin:0 100%}
+.talk .stick{animation:point .5s ease-in-out infinite alternate}
+@keyframes point{to{transform:rotate(16deg)}}
+.sir .mouth{transform-box:fill-box;transform-origin:center top}
+.talk .mouth{animation:talk .16s linear infinite alternate}
+@keyframes talk{from{transform:scaleY(.3)}to{transform:scaleY(1.5)}}
+.bubble{position:relative;justify-self:start;align-self:center;background:var(--white);border:3px solid var(--ink);border-radius:20px;padding:10px 18px;max-width:560px;min-height:52px;line-height:1.3}
+.bubble::before{content:"";position:absolute;left:-13px;bottom:16px;width:20px;height:20px;background:var(--white);border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg) skew(12deg,12deg)}
+.nav{display:flex;align-items:center;gap:12px;align-self:center}
+.nav span{background:var(--white);border:3px solid var(--ink);border-radius:999px;padding:4px 14px;white-space:nowrap}
+
+.win{position:fixed;z-index:50;width:min(370px,calc(100vw - 40px));background:var(--white);border:4px solid var(--ink);border-radius:12px;box-shadow:10px 10px 0 rgba(20,18,58,.5);animation:pop .3s cubic-bezier(.3,1.7,.5,1) both}
+.win header{display:flex;justify-content:space-between;align-items:center;background:var(--blue);color:var(--white);padding:6px 8px 6px 16px;border-radius:7px 7px 0 0}
+.win header button{width:34px;height:30px;background:var(--red);color:var(--white);border:2px solid var(--white);border-radius:6px;line-height:1}
+.win p{padding:20px 20px 14px;font-size:20px;line-height:1.3}
+.win footer{display:flex;gap:12px;justify-content:flex-end;padding:0 18px 20px;flex-wrap:wrap}
+.win footer .btn{font-size:17px;padding:8px 18px;box-shadow:0 4px 0 var(--ink)}
+
+@media (max-width:760px){
+  :root{--dock:104px}
+  body{font-size:16px}
+  .slide{padding:20px 18px calc(var(--dock) + 34px)}
+  .two{grid-template-columns:1fr;gap:18px}
+  .wa{font-size:clamp(40px,12vw,64px)}
+  .s1 .wa{font-size:clamp(32px,11.6vw,88px)}
+  .lead{margin-top:10px;font-size:17px}
+  .pie{gap:18px}
+  .pie svg{width:36%}
+  .phone{padding:16px}
+  .phone dl{min-height:124px;margin-bottom:14px;gap:8px}
+  .crowd{height:210px}
+  .mate{width:44px}
+  .arena{height:200px}
+  .bill{padding:14px 18px 24px}
+  .bill td{padding:3px 0}
+  .bill tr:last-child td{font-size:22px;padding-top:8px}
+  .wheelbox{width:min(78vw,40vh)}
+  .verdict{min-height:120px;text-align:center;align-items:center}
+  .s5 .spinrow{text-align:center}
+  .dock{grid-template-columns:auto 1fr;gap:10px;padding-left:6px;padding-right:12px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+  .sir{width:78px;height:84px}
+  .bubble{font-size:15px;line-height:1.25;padding:8px 14px;align-self:end;margin-bottom:4px;margin-right:94px;min-height:0}
+  .nav{position:fixed;right:12px;bottom:max(16px,env(safe-area-inset-bottom))}
+  .nav span,.nav .back{display:none}
+  .nav .btn{padding:10px 16px;font-size:17px}
+}
+@media (max-width:760px) and (max-height:700px){.slide{padding-top:12px}.crowd{height:180px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mate" viewBox="0 0 60 110">
+    <path d="M20 68v36M40 68v36" stroke="#14123a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M12 42 4 24M48 42l8-18" stroke="var(--skin)" stroke-width="8" stroke-linecap="round"/>
+    <rect x="11" y="36" width="38" height="40" rx="12" fill="var(--c)" stroke="#14123a" stroke-width="3"/>
+    <circle cx="30" cy="20" r="16" fill="var(--skin)" stroke="#14123a" stroke-width="3"/>
+    <path d="M14 17Q16 1 31 2q15 0 15 15-8-8-16-7-9 0-16 7Z" fill="#14123a"/>
+    <circle cx="24" cy="21" r="2.4"/><circle cx="36" cy="21" r="2.4"/>
+    <path d="M23 27q7 7 14 0" fill="none" stroke="#14123a" stroke-width="2.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="flower" viewBox="-14 -14 28 28">
+    <g fill="var(--c)" stroke="#5b0b2f" stroke-width="1"><circle r="6" cy="-7"/><circle r="6" cx="6.7" cy="-2.2"/><circle r="6" cx="4.1" cy="5.7"/><circle r="6" cx="-4.1" cy="5.7"/><circle r="6" cx="-6.7" cy="-2.2"/></g><circle r="4.5" fill="#ffd21f"/>
+  </symbol>
+</svg>
+
+<main id="deck">
+  <section class="slide s1" aria-label="Slide 1">
+    <div class="rays"></div>
+    <div class="wrap">
+      <h1 class="wa" data-arc data-rainbow>Annual Friendship Review_2026</h1>
+      <p class="lead">Presented by Seshu. Attendance is compulsory. Proxy is not allowed.</p>
+      <form class="register" id="register">
+        <label class="sr" for="who">Your name</label>
+        <input id="who" maxlength="18" autocomplete="off" placeholder="Type your name">
+        <button class="btn">Mark me present</button>
+      </form>
+      <div id="stampbox" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="slide s2" aria-label="Slide 2" hidden>
+    <div class="wrap two">
+      <div class="head">
+        <h2 class="wa">On the way</h2>
+        <p class="lead">Where your friend really is after saying “mawa, 5 minutes”.</p>
+      </div>
+      <div class="pie">
+        <svg viewBox="0 0 150 150" role="img" aria-label="Still in bed 58 percent, in the bathroom 21 percent, choosing a shirt 17 percent, really on the way 4 percent" id="pie"></svg>
+        <ul class="key" id="key"></ul>
+      </div>
+      <div class="phone" id="phone">
+        <dl aria-live="polite">
+          <div><dt>Your friend says</dt><dd id="says">“On the way, mawa”</dd></div>
+          <div><dt>Reality</dt><dd class="truth" id="truth">Call and find out</dd></div>
+        </dl>
+        <button class="btn red" id="call">Call your friend</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide s3" aria-label="Slide 3" hidden>
+    <div class="wrap">
+      <h2 class="wa">Goa trip</h2>
+      <p class="lead">Planned every year since first year. Everybody is in. Definitely this time.</p>
+      <div class="crowd" id="crowd"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <button class="btn" id="confirm">Ask who is really coming</button>
+    </div>
+  </section>
+
+  <section class="slide s4" aria-label="Slide 4" hidden>
+    <div class="wrap two">
+      <div class="head"><h2 class="wa">Who will pay?</h2></div>
+      <div class="bill">
+        <table>
+          <tr><td>Chicken biryani, 4 plates</td><td>₹1,120</td></tr>
+          <tr><td>Cool drinks</td><td>₹180</td></tr>
+          <tr><td>Order of the friend who said “I’m not hungry”</td><td>₹640</td></tr>
+          <tr><td>Emotional damage</td><td>₹300</td></tr>
+          <tr><td>Total</td><td>₹2,240</td></tr>
+        </table>
+      </div>
+      <div class="arena" id="arena">
+        <p id="escapes" aria-live="polite">Be a good friend. Press the button.</p>
+        <button class="btn green run" id="run">I’ll pay</button>
+        <button class="later" id="later">Split it later</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide s5" aria-label="Slide 5" hidden>
+    <div class="wrap two">
+      <div class="head"><h2 class="wa">Your job</h2></div>
+      <div class="wheelbox">
+        <svg class="pin" viewBox="0 0 44 52" aria-hidden="true"><path d="M4 4h36L22 48Z" fill="#df2a1c" stroke="#14123a" stroke-width="5" stroke-linejoin="round"/></svg>
+        <svg class="wheel" id="wheel" viewBox="-160 -160 320 320" aria-hidden="true"></svg>
+      </div>
+      <div class="spinrow">
+        <div class="verdict" id="verdict" aria-live="polite"><h3>Position vacant</h3><p>Every friend group has eight jobs. The wheel decides which one is yours.</p></div>
+        <button class="btn red" id="spin" style="margin-top:14px">Spin the wheel</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide s6" aria-label="Slide 6" hidden>
+    <div class="wrap">
+      <h2 class="wa" data-arc>Thank you</h2>
+      <div class="cert">
+        <p>This certifies that</p>
+        <h3 id="cname"></h3>
+        <p>has survived another year with us and is hereby appointed</p>
+        <h3 class="role" id="crole"></h3>
+        <small>Valid until you return my charger.</small>
+      </div>
+      <div class="acts">
+        <button class="btn" id="share">Send to the group</button>
+        <button class="btn white" id="doubt">I have a doubt</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="dock" id="dock">
+  <button class="sir" id="sir" aria-label="Poke Samosa Sir">
+    <svg viewBox="0 0 140 146" aria-hidden="true">
+      <g class="stick"><path d="M112 92 136 18" stroke="#14123a" stroke-width="5" stroke-linecap="round"/><circle cx="136" cy="17" r="5" fill="#df2a1c"/></g>
+      <path d="M44 122v16M78 122v16" stroke="#14123a" stroke-width="7" stroke-linecap="round"/>
+      <path d="M100 96q8 4 13-6M20 96q-12 2-13 14" fill="none" stroke="#14123a" stroke-width="6" stroke-linecap="round"/>
+      <path d="M61 8q8 0 13 11l37 88q5 14-9 17-41 7-82 0-14-3-9-17l37-88q5-11 13-11Z" fill="#e79a32" stroke="#14123a" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M16 112q8-8 15 0 8-8 15 0 8-8 15 0 8-8 15 0 8-8 15 0 8-8 15 0" fill="none" stroke="#9c5a10" stroke-width="4" stroke-linecap="round"/>
+      <path d="M57 28l-6 14M71 34l3 9" stroke="#9c5a10" stroke-width="4" stroke-linecap="round"/>
+      <g class="lids"><circle cx="47" cy="64" r="12" fill="#fff"/><circle cx="76" cy="64" r="12" fill="#fff"/><circle cx="50" cy="66" r="5"/><circle cx="79" cy="66" r="5"/></g>
+      <g fill="none" stroke="#14123a" stroke-width="4"><circle cx="47" cy="64" r="14"/><circle cx="76" cy="64" r="14"/></g>
+      <path d="M61 84q-8-8-22 1 12 9 22 2 10 7 22-2-14-9-22-1Z" fill="#14123a"/>
+      <ellipse class="mouth" cx="61" cy="96" rx="8" ry="5" fill="#7a0f1c"/>
+    </svg>
+  </button>
+  <div class="bubble"><span id="said" aria-hidden="true"></span><span class="sr" id="saidsr" aria-live="polite"></span></div>
+  <div class="nav">
+    <button class="btn white back" id="back" aria-label="Previous slide">Back</button>
+    <span id="num"></span>
+    <button class="btn" id="next">Next</button>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slides = [...document.querySelectorAll('.slide')];
+const state = { at: 0, name: '', role: null, busy: false };
+const rainbow = [['#ff8a80', '#e3170a'], ['#ffc46b', '#ff7a00'], ['#fff39a', '#ffc400'], ['#a8f0a0', '#17a845'], ['#9be8ff', '#0a9be0'], ['#ffb3dc', '#f0379a']];
+
+document.querySelectorAll('.wa').forEach(h => {
+  const text = h.textContent.trim();
+  h.setAttribute('aria-label', text.replace('_', ' '));
+  h.textContent = '';
+  let i = 0;
+  text.split(' ').forEach(word => {
+    const w = document.createElement('span');
+    w.className = 'w';
+    w.setAttribute('aria-hidden', 'true');
+    const letters = [...word];
+    letters.forEach((ch, k) => {
+      const arc = document.createElement('span');
+      arc.className = 'arc';
+      if ('arc' in h.dataset) {
+        const t = letters.length > 1 ? k / (letters.length - 1) * 2 - 1 : 0;
+        arc.style.transform = `translateY(${(t * t * .2).toFixed(3)}em) rotate(${(t * 7).toFixed(2)}deg)`;
+      }
+      const l = document.createElement('span');
+      l.className = 'l';
+      l.style.setProperty('--i', i);
+      if ('rainbow' in h.dataset) {
+        const [a, b] = rainbow[i % rainbow.length];
+        l.style.cssText += `--g1:${a};--g2:${b};--ex:#0a1250`;
+      }
+      const glyph = ch === '_' ? '\u00a0' : ch;
+      const ext = document.createElement('i');
+      ext.className = 'ext';
+      ext.textContent = glyph;
+      const fr = document.createElement('b');
+      fr.className = 'fr';
+      fr.textContent = glyph;
+      l.append(ext, fr);
+      arc.append(l);
+      w.append(arc);
+      i++;
+    });
+    h.append(w, ' ');
+  });
+});
+
+let typing;
+function say(text) {
+  clearInterval(typing);
+  $('saidsr').textContent = text;
+  const out = $('said');
+  if (calm) { out.textContent = text; return; }
+  let n = 0;
+  out.textContent = '';
+  $('sir').classList.add('talk');
+  typing = setInterval(() => {
+    out.textContent = text.slice(0, ++n);
+    if (n >= text.length) { clearInterval(typing); $('sir').classList.remove('talk'); }
+  }, 22);
+}
+
+const notes = [
+  () => state.name ? `${state.name} is present. We can start.` : 'Good morning, class. I am Samosa Sir. Sign the register.',
+  () => 'We studied 500 friends who said this. We are still waiting for 480.',
+  () => 'Twelve people typed “I’m in”. Now ask them again.',
+  () => 'The bill came. See how everyone got a phone call?',
+  () => 'Spin it. No salary, no leave, no resignation.',
+  () => 'Take your certificate. Please keep your doubts at home.'
+];
+
+const moves = [
+  [{ transform: 'scale(0) rotate(-1080deg)' }, { transform: 'none' }],
+  [{ transform: 'translateX(100%) rotate(12deg)' }, { transform: 'translateX(-4%) rotate(-2deg)', offset: .7 }, { transform: 'none' }],
+  [{ transform: 'translateY(-100%)' }, { transform: 'none', offset: .55 }, { transform: 'translateY(-12%)', offset: .72 }, { transform: 'none', offset: .88 }, { transform: 'translateY(-3%)', offset: .94 }, { transform: 'none' }],
+  [{ transform: 'perspective(1200px) rotateY(180deg) scale(.5)' }, { transform: 'none' }],
+  [{ clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(18% at 50% 50%)', offset: .4 }, { clipPath: 'circle(12% at 50% 50%)', offset: .55 }, { clipPath: 'circle(100% at 50% 50%)' }]
+];
+
+function show(to, instant) {
+  if (state.busy || to < 0 || to >= slides.length) return;
+  const from = slides[state.at], next = slides[to];
+  const same = from === next;
+  state.at = to;
+  $('num').textContent = `${to + 1} of ${slides.length}`;
+  $('back').style.visibility = to ? 'visible' : 'hidden';
+  $('next').textContent = to === slides.length - 1 ? 'Again' : 'Next';
+  say(notes[to]());
+  if (to === slides.length - 1) certificate();
+  if (to === 0) { $('register').hidden = false; $('stampbox').replaceChildren(); }
+  const finish = () => {
+    if (!same) { from.hidden = true; from.classList.remove('live'); from.style.zIndex = ''; }
+    next.style.zIndex = '';
+    state.busy = false;
+    if (to === slides.length - 1) petals(42);
+  };
+  next.hidden = false;
+  next.scrollTop = 0;
+  next.classList.add('live');
+  if (instant || same || calm) { finish(); return; }
+  state.busy = true;
+  from.style.zIndex = 1;
+  next.style.zIndex = 2;
+  const run = next.animate(moves[(to + moves.length - 1) % moves.length], { duration: 750, easing: 'cubic-bezier(.3,.8,.3,1)' });
+  run.onfinish = finish;
+}
+const forward = () => show(state.at === slides.length - 1 ? 0 : state.at + 1);
+$('next').onclick = forward;
+$('back').onclick = () => show(state.at - 1);
+addEventListener('keydown', e => {
+  if (e.target.matches('input') || document.querySelector('.win')) return;
+  if (e.key === 'ArrowRight' || e.key === 'PageDown') forward();
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') show(state.at - 1);
+});
+let touch;
+$('deck').addEventListener('touchstart', e => { touch = e.target.closest('.arena,input') ? null : [e.touches[0].clientX, e.touches[0].clientY]; }, { passive: true });
+$('deck').addEventListener('touchend', e => {
+  if (!touch) return;
+  const dx = e.changedTouches[0].clientX - touch[0], dy = e.changedTouches[0].clientY - touch[1];
+  if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6) dx < 0 ? forward() : show(state.at - 1);
+}, { passive: true });
+
+$('register').onsubmit = e => {
+  e.preventDefault();
+  const name = $('who').value.trim();
+  if (!name) { say('Blank attendance? Write your name, not your marks.'); $('who').focus(); return; }
+  state.name = name;
+  $('who').blur();
+  const s = document.createElement('div');
+  s.className = 'stamp';
+  s.textContent = `${name}: late by 45 minutes`;
+  $('stampbox').replaceChildren(s);
+  $('register').hidden = true;
+  $('next').focus({ preventScroll: true });
+  say(`Present, ${name}. Late, but present. Press Next.`);
+};
+
+const pokes = ['Don’t touch. I am hot.', 'I am a teacher, not a snack.', 'One more poke and I call your parents.', 'Chutney is not included.', 'Okay, 5 marks cut.'];
+let poke = 0;
+$('sir').onclick = () => say(pokes[poke++ % pokes.length]);
+
+const places = [['Still in bed', 58, '#df2a1c'], ['In the bathroom', 21, '#1c36b8'], ['Choosing a shirt', 17, '#0f8f5c'], ['Really on the way', 4, '#ffffff']];
+let sum = 0;
+$('pie').innerHTML = '<circle cx="75" cy="75" r="50" style="stroke:#14123a;stroke-width:62;stroke-dasharray:none;animation:none"/>' + places.map(([, p, c], i) => {
+  const s = `<circle cx="75" cy="75" r="50" stroke="${c}" stroke-dashoffset="${(-sum * 3.1416).toFixed(2)}" style="--len:${(p * 3.1416).toFixed(2)};--d:${.9 + i * .35}s"/>`;
+  sum += p;
+  return s;
+}).join('');
+$('key').innerHTML = places.map(([t, p, c]) => `<li><i style="background:${c}"></i><span>${t}, ${p}%</span></li>`).join('');
+
+const calls = [
+  ['“Just started, mawa”', 'Eyes are still closed'],
+  ['“Near the signal”', 'Near the fridge'],
+  ['“Traffic is very bad ra”', 'Traffic is outside the bathroom'],
+  ['“Parking the bike”', 'Searching for the bike key'],
+  ['“I can see you, wave your hand”', 'Has not worn a shirt yet'],
+  ['“Oh, was it today?”', 'Went back to sleep']
+];
+let dial = 0;
+$('call').onclick = () => {
+  const [a, b] = calls[dial++ % calls.length];
+  const p = $('phone');
+  p.classList.remove('ring');
+  void p.offsetWidth;
+  p.classList.add('ring');
+  $('call').disabled = true;
+  $('call').textContent = 'Ringing…';
+  $('says').classList.remove('pop');
+  $('truth').classList.remove('pop');
+  setTimeout(() => {
+    $('says').textContent = a;
+    $('truth').textContent = '…';
+    $('says').classList.add('pop');
+  }, calm ? 0 : 950);
+  setTimeout(() => {
+    $('truth').textContent = b;
+    $('truth').classList.add('pop');
+    $('call').disabled = false;
+    $('call').textContent = 'Call again';
+  }, calm ? 10 : 1700);
+};
+
+const shirts = ['#df2a1c', '#1c36b8', '#ffd21f', '#0f8f5c', '#ff78ae', '#ffffff'];
+const skins = ['#c98a56', '#a96b3c', '#dba06c', '#8b5530'];
+const drops = [[3, 'Amma said no.'], [2, 'Exam undi ra.'], [2, 'I will confirm tonight.'], [2, 'Budget? I thought it was free.'], [1, 'Bike is in servicing.'], [1, 'My cousin’s marriage.']];
+let step = 0;
+function gather() {
+  step = 0;
+  $('crowd').innerHTML = Array.from({ length: 12 }, (_, i) => `<svg class="mate" viewBox="0 0 60 110" style="--n:${i};--c:${shirts[i % 6]};--skin:${skins[i % 4]}" aria-hidden="true"><use href="#mate"/></svg>`).join('');
+  $('count').textContent = 'Coming: 12 people';
+  $('confirm').textContent = 'Ask who is really coming';
+}
+gather();
+function excuse(text) {
+  $('crowd').querySelector('.excuse')?.remove();
+  const e = document.createElement('div');
+  e.className = 'excuse';
+  e.textContent = text;
+  $('crowd').append(e);
+}
+$('confirm').onclick = () => {
+  const mates = [...$('crowd').querySelectorAll('.mate:not(.gone)')];
+  if (step > drops.length) { gather(); return; }
+  if (step === drops.length) {
+    step++;
+    excuse('Trip completed. Solo. 46 stories posted.');
+    $('count').textContent = 'Friends in the photos: 0';
+    $('confirm').textContent = 'Plan next year’s trip';
+    if (!calm) mates[0].animate([{ transform: 'none' }, { transform: 'translateX(-38vw) rotate(-8deg)', offset: .3 }, { transform: 'translateX(38vw) rotate(8deg)', offset: .75 }, { transform: 'none' }], { duration: 2600, easing: 'ease-in-out' });
+    return;
+  }
+  const [n, text] = drops[step++];
+  excuse(text);
+  mates.sort(() => Math.random() - .5).slice(0, n).forEach((m, i) => {
+    m.classList.add('gone');
+    const side = Math.random() < .5 ? -1 : 1;
+    if (calm) { m.remove(); return; }
+    m.animate([{ transform: 'none' }, { transform: `translate(${side * 60}px,-120px) rotate(${side * 200}deg)`, offset: .35 }, { transform: `translate(${side * 75}vw,60vh) rotate(${side * 1100}deg)` }], { duration: 1000, delay: i * 110, easing: 'ease-in', fill: 'forwards' }).onfinish = () => m.remove();
+  });
+  const left = mates.length - n;
+  $('count').textContent = left === 1 ? 'Coming: 1 person, and the sunglasses are already bought' : `Coming: ${left} people`;
+  $('confirm').textContent = left === 1 ? 'Start the trip' : 'Ask again';
+};
+
+const dodge = ['Phone is ringing', 'Washroom', 'Wallet is at home', 'Tying my shoes', 'Next time pakka', 'UPI is not working', 'Who, me?', 'Tired. You win.'];
+let ran = 0, caught = false, lastRun = 0;
+function flee(e) {
+  if (caught) return;
+  if (e.cancelable) e.preventDefault();
+  if (Date.now() - lastRun < 140) return;
+  lastRun = Date.now();
+  const a = $('arena').getBoundingClientRect(), b = $('run');
+  b.textContent = dodge[ran++];
+  const hw = b.offsetWidth / 2 + 8, hh = b.offsetHeight / 2 + 8;
+  if (ran >= dodge.length) {
+    caught = true;
+    b.style.left = '50%';
+    b.style.top = '52%';
+    $('escapes').textContent = 'Now press it.';
+    return;
+  }
+  const px = (e.clientX || a.left + a.width / 2) - a.left, py = (e.clientY || a.top + a.height / 2) - a.top;
+  let best = [0, 0, -1];
+  for (let i = 0; i < 14; i++) {
+    const x = hw + Math.random() * Math.max(0, a.width - hw * 2), y = 48 + hh + Math.random() * Math.max(0, a.height - hh * 2 - 90);
+    const d = Math.hypot(x - px, (y - py) * 1.6);
+    if (d > best[2]) best = [x, y, d];
+  }
+  b.style.left = best[0] + 'px';
+  b.style.top = best[1] + 'px';
+  $('escapes').textContent = ran === 1 ? 'Escaped once' : `Escaped ${ran} times`;
+}
+$('run').addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') flee(e); });
+$('run').addEventListener('pointerdown', flee);
+$('run').addEventListener('click', e => {
+  if (!caught) { flee(e); return; }
+  if (Date.now() - lastRun < 350) return;
+  popup('Payment failed', 'Reason: everybody already left the restaurant.', [['Wash the plates', () => { ran = 0; caught = false; $('run').textContent = 'I’ll pay'; $('escapes').textContent = 'Be a good friend. Press the button.'; }]]);
+});
+$('later').onclick = () => popup('Saved for later', 'Added to the pending list, just below the tea from 2023.', [['Okay, never']]);
+
+const jobs = [
+  ['Charger thief', 'Borrowed it for ten minutes. That was in 2023.', '#ffd21f'],
+  ['Blue tick boss', 'Reads everything. Replies to nothing.', '#7fd4ff'],
+  ['Plan canceller', 'Cancels the 6:00 plan at 5:55.', '#ff9d6b'],
+  ['Love adviser', 'Single since birth. Gives relationship advice daily.', '#ffffff'],
+  ['Plate pirate', 'Says “I’m not hungry”, then eats from every plate.', '#9be39b'],
+  ['Shortcut expert', 'Said “I know a shortcut”. We reached the next district.', '#ffd21f'],
+  ['Loan minister', 'Owes everyone. Remembers no one.', '#7fd4ff'],
+  ['Reel supplier', 'Sends 40 reels a day and calls it a conversation.', '#ff9d6b']
+];
+const slice = 360 / jobs.length;
+const at = (deg, r) => [r * Math.sin(deg * Math.PI / 180), -r * Math.cos(deg * Math.PI / 180)].map(v => v.toFixed(2)).join(' ');
+$('wheel').innerHTML = '<circle r="156" fill="#14123a"/>' + jobs.map(([t, , c], i) => {
+  const a = i * slice;
+  return `<path d="M0 0L${at(a - slice / 2, 148)}A148 148 0 0 1 ${at(a + slice / 2, 148)}Z" fill="${c}" stroke="#14123a" stroke-width="3"/><g transform="rotate(${a - 90})"><text x="140" y="5" text-anchor="end">${t}</text></g>`;
+}).join('') + '<circle r="20" fill="#df2a1c" stroke="#14123a" stroke-width="5"/>';
+let angle = 0;
+$('spin').onclick = () => {
+  const pick = Math.floor(Math.random() * jobs.length);
+  const target = angle - (angle % 360) + 360 * 6 + (360 - pick * slice) + (Math.random() - .5) * slice * .6;
+  const v = $('verdict');
+  v.classList.remove('pop');
+  $('spin').disabled = true;
+  say('Round and round, like your excuses.');
+  const spin = $('wheel').animate([{ transform: `rotate(${angle}deg)` }, { transform: `rotate(${target}deg)` }], { duration: calm ? 1 : 4200, easing: 'cubic-bezier(.12,.7,.1,1)', fill: 'forwards' });
+  angle = target;
+  spin.onfinish = () => {
+    state.role = jobs[pick];
+    v.querySelector('h3').textContent = jobs[pick][0];
+    v.querySelector('p').textContent = jobs[pick][1];
+    v.classList.add('pop');
+    $('spin').disabled = false;
+    $('spin').textContent = 'Not fair, spin again';
+    say(state.name ? `${state.name}, we all knew it already.` : 'We all knew it already.');
+  };
+};
+
+function certificate() {
+  $('cname').textContent = state.name || 'Proxy attendance';
+  $('crole').textContent = state.role ? state.role[0] : 'Jobless friend';
+}
+function petals(n) {
+  if (calm) return;
+  const colors = ['#ff9d00', '#ffd21f', '#ff5fa2', '#ff6a3c'];
+  for (let i = 0; i < n; i++) {
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    p.setAttribute('class', 'petal');
+    p.setAttribute('aria-hidden', 'true');
+    p.style.cssText = `left:${Math.random() * 100}vw;--c:${colors[i % 4]}`;
+    p.innerHTML = '<use href="#flower"/>';
+    document.body.append(p);
+    p.animate([{ transform: 'none' }, { transform: `translate(${(Math.random() - .5) * 260}px,112vh) rotate(${(Math.random() - .5) * 1400}deg)` }], { duration: 2600 + Math.random() * 2600, delay: Math.random() * 1400, easing: 'cubic-bezier(.3,.2,.7,1)', fill: 'forwards' }).onfinish = () => p.remove();
+  }
+}
+$('share').onclick = async () => {
+  const url = location.origin + location.pathname;
+  const text = state.role ? `I am officially the ${state.role[0]} of our group. Come and take your job:` : 'Annual Friendship Review 2026. Attendance is compulsory:';
+  if (navigator.share) {
+    try { await navigator.share({ title: document.title, text, url }); } catch { }
+    return;
+  }
+  open('https://wa.me/?text=' + encodeURIComponent(`${text} ${url}`), '_blank', 'noopener');
+};
+
+let stack = 0;
+function popup(title, text, actions, spot) {
+  if (title !== 'Samosa Sir' && document.querySelector('.win')) return;
+  const w = document.createElement('div');
+  w.className = 'win';
+  w.setAttribute('role', 'alertdialog');
+  w.setAttribute('aria-label', title);
+  const head = document.createElement('header');
+  const t = document.createElement('span');
+  t.textContent = title;
+  const x = document.createElement('button');
+  x.textContent = '✕';
+  x.setAttribute('aria-label', 'Close');
+  head.append(t, x);
+  const p = document.createElement('p');
+  p.textContent = text;
+  const foot = document.createElement('footer');
+  const close = () => w.remove();
+  actions.forEach(([label, fn], i) => {
+    const b = document.createElement('button');
+    b.className = 'btn' + (i ? ' white' : '');
+    b.textContent = label;
+    b.onclick = () => { close(); fn?.(); };
+    foot.append(b);
+  });
+  x.onclick = () => { close(); actions[0][1]?.(); };
+  w.append(head, p, foot);
+  document.body.append(w);
+  const [px, py] = spot || [.5, .4];
+  w.style.left = Math.max(12, (innerWidth - w.offsetWidth - 12) * px) + 'px';
+  w.style.top = Math.max(12, (innerHeight - w.offsetHeight - 24) * py) + 'px';
+  w.style.zIndex = 50 + ++stack;
+  foot.querySelector('.btn').focus({ preventScroll: true });
+  return w;
+}
+
+const doubts = [
+  'Doubt not found.', 'Did you attend even one class?', 'Ask in the group. Nobody will reply.', 'This will not come in the exam.',
+  'Good question. Next question.', 'Google is also tired of you.', 'Your doubt is important to us. Please hold for 9 years.', 'Even I don’t know. I am a samosa.',
+  'Error 404: brain on leave.', 'First return the charger.', 'Say sorry to finish this.'
+];
+let flood = [];
+function doubt() {
+  const start = flood.length;
+  const burst = start ? doubts.length - start : 1;
+  for (let i = 0; i < burst; i++) {
+    setTimeout(() => {
+      const n = flood.length, last = n === doubts.length - 1;
+      flood.push(popup('Samosa Sir', doubts[n], last ? [['Sorry, sir', sorry]] : [['But sir…', n ? hush : doubt]], n ? [Math.random(), Math.random()] : [.5, .4]));
+      if (last) { const w = flood[n]; w.style.left = (innerWidth - w.offsetWidth) / 2 + 'px'; w.style.top = (innerHeight - w.offsetHeight) * .4 + 'px'; }
+    }, i * 170);
+  }
+}
+function hush() { say('Closing one by one? You have a lot of free time.'); }
+function sorry() {
+  flood.filter(w => w.isConnected).forEach((w, i) => {
+    if (calm) { w.remove(); return; }
+    w.style.pointerEvents = 'none';
+    w.animate([{ transform: 'none' }, { transform: `translateY(120vh) rotate(${(Math.random() - .5) * 160}deg)` }], { duration: 700, delay: i * 60, easing: 'cubic-bezier(.6,-.3,.8,.6)', fill: 'forwards' }).onfinish = () => w.remove();
+  });
+  flood = [];
+  say('Forgiven. Class dismissed. Happy New Year!');
+  petals(60);
+}
+$('doubt').onclick = () => { if (!flood.some(w => w.isConnected)) { flood = []; doubt(); } };
+
+document.fonts.ready.then(() => show(Math.min(slides.length, Math.max(1, parseInt(location.hash.slice(1)) || 1)) - 1, true));
+</script>
+</body>
+</html>
