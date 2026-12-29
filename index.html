@@ -65,7 +65,8 @@ button{cursor:pointer}
 @keyframes rise{from{transform:translateY(100vh) rotate(90deg)}}
 
 .s1{background:var(--blue);color:var(--white);text-align:center}
-.rays{position:absolute;left:50%;top:44%;width:240vmax;height:240vmax;margin:-120vmax 0 0 -120vmax;background:repeating-conic-gradient(var(--blue2) 0 9deg,var(--blue) 9deg 18deg);animation:turn 90s linear infinite}
+.rays{position:fixed;inset:0;overflow:hidden}
+.rays::before{content:"";position:absolute;left:50%;top:44%;width:240vmax;height:240vmax;margin:-120vmax 0 0 -120vmax;background:repeating-conic-gradient(var(--blue2) 0 9deg,var(--blue) 9deg 18deg);animation:turn 90s linear infinite}
 @keyframes turn{to{transform:rotate(360deg)}}
 .s1 .wa{font-size:clamp(46px,min(11.4vw,17vh),148px);--enter:drop}
 .s1 .wa .w{display:block;margin:0}
